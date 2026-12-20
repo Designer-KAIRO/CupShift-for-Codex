@@ -1,4 +1,8 @@
-# 杯杯值班 · CupShift
+# CupShift — Your desktop companion for Codex
+
+**简体中文** · [繁體中文](Traditional.md) · [English](English.md)
+
+杯杯值班是一款 Windows 桌宠，提供简体中文、繁體中文和 English 三种界面。
 
 **把 Codex 放在副屏，把杯子留在主屏。** 想暂时闭麦、关掉语音播放，或回到正在看的对话，点一下桌面上的杯子就能找到按钮。
 
@@ -22,8 +26,11 @@
 1. 在 Windows 10 或 11 的 64 位电脑上下载上面的 ZIP。请选 `CupShift-Windows-x64.zip`，GitHub 自动生成的 Source code 压缩包里只有项目介绍和图片。
 2. 完整解压到你想保留的位置，打开文件夹，双击 `CupShift.exe`。请将旁边的运行文件一起保留。
 3. 选一只杯子，点「回到桌面」。拖动换位置，单击展开快捷栏，右键打开菜单。双击任务栏托盘里的杯子可以重新打开面板。
+4. 在面板右上角打开「设置」，用第一项「语言 / Language」切换界面。即刻生效，下次启动会记住选择。Codex 发来的消息保留原文。
 
-运行需要 .NET Framework 4.8 和 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。首次公开试用版未做代码签名。无需 API 密钥，不设置开机启动。要完全退出，请从托盘菜单选择「退出桌宠」。
+升级时先从托盘退出旧版，再解压并运行新版。原有设置和游戏最高分会保留。
+
+运行需要 .NET Framework 4.8 和 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。当前版本未做代码签名。无需 API 密钥，不设置开机启动。要完全退出，请从托盘菜单选择「退出桌宠」。
 
 ## 今天谁值班？
 
