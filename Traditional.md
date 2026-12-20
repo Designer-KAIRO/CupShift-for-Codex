@@ -4,7 +4,7 @@
 
 **讓 Codex 留在副螢幕，把杯子放在主螢幕。** 杯杯值班是一款 Windows 桌寵。想暫時關閉麥克風、將語音播放靜音，或回到目前的對話，點一下桌面上的杯子就能找到按鈕。
 
-[**下載 Windows x64 免安裝版**](https://github.com/Designer-KAIRO/CupShift/releases/latest/download/CupShift-Windows-x64.zip) · [版本說明與校驗檔](https://github.com/Designer-KAIRO/CupShift/releases/latest)
+[**下載 Windows x64 免安裝版**](https://github.com/Designer-KAIRO/CupShift-for-Codex/releases/latest/download/CupShift-Windows-x64.zip) · [版本說明與校驗檔](https://github.com/Designer-KAIRO/CupShift-for-Codex/releases/latest)
 
 ![點一下珍珠奶茶，切換麥克風與語音播放，再回到副螢幕上的 Codex 對話](desktop-tw.gif)
 

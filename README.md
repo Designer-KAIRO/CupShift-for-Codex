@@ -6,7 +6,7 @@
 
 **把 Codex 放在副屏，把杯子留在主屏。** 想暂时闭麦、关掉语音播放，或回到正在看的对话，点一下桌面上的杯子就能找到按钮。
 
-**[下载 Windows x64 便携版](https://github.com/Designer-KAIRO/CupShift/releases/latest/download/CupShift-Windows-x64.zip)**　·　[查看版本和校验文件](https://github.com/Designer-KAIRO/CupShift/releases/latest)
+**[下载 Windows x64 便携版](https://github.com/Designer-KAIRO/CupShift-for-Codex/releases/latest/download/CupShift-Windows-x64.zip)**　·　[查看版本和校验文件](https://github.com/Designer-KAIRO/CupShift-for-Codex/releases/latest)
 
 ![单击桌面上的珍珠奶茶，切换麦克风与语音播放，再调出副屏上的 Codex 当前对话](desktop.gif)
 

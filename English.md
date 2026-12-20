@@ -4,7 +4,7 @@
 
 **Keep Codex on your second monitor and a little cup on your main screen.** Click the cup to mute your mic, silence voice playback, or bring your current chat back into view.
 
-[**Download for Windows x64**](https://github.com/Designer-KAIRO/CupShift/releases/latest/download/CupShift-Windows-x64.zip) · [Release notes and checksum](https://github.com/Designer-KAIRO/CupShift/releases/latest)
+[**Download for Windows x64**](https://github.com/Designer-KAIRO/CupShift-for-Codex/releases/latest/download/CupShift-Windows-x64.zip) · [Release notes and checksum](https://github.com/Designer-KAIRO/CupShift-for-Codex/releases/latest)
 
 ![Clicking the bubble tea cup to mute the microphone, silence playback and return to the existing Codex window](desktop-en.gif)
 
