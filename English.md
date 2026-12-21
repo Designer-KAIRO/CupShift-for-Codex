@@ -6,6 +6,8 @@
 
 [**Download for Windows x64**](https://github.com/Designer-KAIRO/CupShift-for-Codex/releases/latest/download/CupShift-Windows-x64.zip) · [Release notes and checksum](https://github.com/Designer-KAIRO/CupShift-for-Codex/releases/latest)
 
+**[What’s new in v0.3.0](Updates.md#en)** · Voice XP, milestone medals and stages
+
 ![Clicking the bubble tea cup to mute the microphone, silence playback and return to the existing Codex window](desktop-en.gif)
 
 I use two monitors. Codex sits on the left, and I work on the right. When the voice bubble moved between tasks, I found myself hunting for the mute button. I made CupShift so my mouse could always go to the same spot.
@@ -18,6 +20,16 @@ I use two monitors. Codex sits on the left, and I work on the right. When the vo
 | **Games** | Opens four short games. Press **Esc** to return to your cup. |
 
 *The demo uses the actual pet and controls with a simulated desktop, Codex window and call states.*
+
+## Your first medal
+
+Click your cup to see the XP bar above the four controls. Click the medal to open **Level progress** and see how much mic time you need for the next level. Switch between cups, bears and classic companions without losing progress.
+
+![The toolbar shows XP, a sprout medal unlocks at level 10, and Stage 2 starts at level 1 with a new frame.](growth-en.gif)
+
+Your first level-up takes 5 minutes with the mic on in a Codex call. Each level takes one more minute. Every 10 levels brings a medal and a chime. After level 100, the next stage starts at level 1. Muting the mic pauses progress. CupShift does not record audio.
+
+*The previews use simulated levels and mic states.*
 
 ## Quick start
 
@@ -62,6 +74,6 @@ Click the fish to choose a game. Switching windows pauses play. Press **Esc** or
 
 ## Local data and links
 
-Preferences, scores and the WebView2 cache stay in `%LOCALAPPDATA%\CupShift`. For integration, CupShift reads local Codex activity, mini bar position, visible notices and voice controls. It does not record audio or monitor global keystrokes. The Kairo promotional link in the panel and tray opens in your default browser when clicked.
+Preferences, level progress, scores and the WebView2 cache stay in `%LOCALAPPDATA%\CupShift`. For integration, CupShift reads local Codex activity, mini bar position, visible notices and voice controls. It does not record audio or monitor global keystrokes. The Kairo promotional link in the panel and tray opens in your default browser when clicked.
 
 This repository publishes guides, previews and Windows downloads only. Third-party licenses and sound credits are included in the ZIP.
