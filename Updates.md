@@ -1,95 +1,71 @@
-# CupShift v0.3.0 · 杯杯成长手册 / Level progress
+# CupShift v0.4.0 · Codex 剩余额度 / Remaining Codex limits
 
 [简体中文](#zh-cn) · [繁體中文](#zh-tw) · [English](#en)
 
-**[下载 Windows x64 · Download ZIP](https://github.com/Designer-KAIRO/CupShift-for-Codex/releases/download/v0.3.0/CupShift-Windows-x64.zip)**　·　[SHA-256](https://github.com/Designer-KAIRO/CupShift-for-Codex/releases/download/v0.3.0/SHA256SUMS.txt)
+**[下载 Windows x64 · Download ZIP](https://github.com/Designer-KAIRO/CupShift-for-Codex/releases/download/v0.4.0/CupShift-Windows-x64.zip)** · [SHA-256](https://github.com/Designer-KAIRO/CupShift-for-Codex/releases/download/v0.4.0/SHA256SUMS.txt)
 
 Windows 10 / 11 x64 · .NET Framework 4.8 · Microsoft Edge WebView2 Runtime · 未签名 / 未簽署 / Unsigned
 
 <a id="zh-cn"></a>
 
-## 杯子的第一枚勋章
+## 单击杯子，看看 Codex 还剩多少额度
 
-单击杯子，四个快捷按钮上方多了一条经验条。点勋章打开**成长手册**，就能看到还要开麦多久才能升级。换成另一只杯子、熊或初代伙伴，进度都会跟着你走。
+我把 Codex 放在副屏。碰上版本更新提示，平时看额度的入口有时会被挡住。准备开一个长任务时，我想在主屏瞄一眼就知道还剩多少，于是把额度放到了杯子的等级条下方。
 
-![点击桌宠查看经验条、10 级授勋和第二阶段 1 级的新勋章边框](growth.gif)
+![模拟演示，左图每周剩余 68%，右图 5 小时剩余 36%、每周剩余 72%](quota.png)
 
-*动图中的等级和开麦状态为模拟演示。*
+*图中额度和等级为模拟数据。*
 
-### 怎么获得经验？
+**橙色是经验，绿色是剩余额度。** 只有周额度时，它占满一行。同时有两个周期时，左边短条显示 **5 小时**，右边长条显示**每周**。每段的百分比单独计算。
 
-桌宠显示时，CupShift 每确认 1 秒 Codex 通话开麦状态，就加 1 XP。安静听回复也计时。只关喇叭不影响经验。闭麦、结束通话、隐藏桌宠或读不到麦克风状态时暂停。**桌宠不录音，也不分析你说了什么。**
+单击额度条可刷新。右键杯子或托盘图标，展开 **Codex 剩余额度**，可查看各周期按本机时间显示的重置时间。
 
-| 进度 | 会发生什么 |
-| --- | --- |
-| 5 分钟 · 第一次升级 | 杯子轻轻跳一下，身边闪过星光。普通升级没有提示音。 |
-| 1 小时 21 分钟 · 第一个 10 级 | 咖啡豆长出新芽。此后每 10 级都有一枚勋章、授勋动画和专属短音效。 |
-| 89 小时 6 分钟 · 第一阶段 100 级 | 获得皇冠勋章。再开麦 104 分钟，进入第二阶段 1 级，换一套勋章边框和音色。 |
+例如右图，5 小时还剩 36%，每周还剩 72%。即使周额度充足，也可能先用完 5 小时额度。两个百分比不能相加。
 
-每次升级比上一次多需 1 分钟，跨阶段也沿用这条曲线。每个阶段都显示 1 到 100 级。五套边框和音色轮换，阶段数继续增加。想静音授勋，可以在成长手册里关闭「十级授勋音效」，换班音效不受影响。
+杯杯通过本机已登录的 Windows 版 Codex 查询账号额度，按实际返回的周期显示。打开菜单时查询，保持打开时约每分钟刷新。读不到数据会显示「暂不可用」，只有确认用完时才显示 0%。杯杯不把额度写入存档。
 
-### 从旧版升级
-
-从系统托盘退出旧版，完整解压 Windows 下载包到新文件夹，运行 `CupShift.exe`。原有设置和小游戏最高分保留。成长进度保存在本机，从首次运行新版开始计算，不追溯旧通话。
-
-[简体中文 · CupShift](README.md)
-
----
+**从旧版升级**　右键托盘图标，选择「退出桌宠」。把 ZIP 完整解压到新文件夹，双击 `CupShift.exe`。原有设置、成长进度和游戏纪录会保留。旧快捷方式如指向原文件夹，请改到新版。
 
 <a id="zh-tw"></a>
 
-## 杯子的第一枚勳章
+## 點一下杯子，看看 Codex 還剩多少額度
 
-點一下杯子，四個快捷按鈕上方就會出現經驗條。點選勳章開啟**成長手冊**，查看距離升級還要開麥多久。所有杯子、熊和初代夥伴共用本機進度。
+我把 Codex 放在副螢幕。遇到版本更新提示時，平常查看額度的入口有時會被擋住。開始一項長任務前，我想在主螢幕瞄一眼就知道還剩多少，於是把額度放在杯子的等級條下方。
 
-![點選桌寵查看經驗條、10 級授勳與第二階段 1 級的新勳章邊框](growth-tw.gif)
+![模擬示範，左圖每週剩餘 68%，右圖 5 小時剩餘 36%、每週剩餘 72%](quota-tw.png)
 
-*動圖中的等級和開麥狀態為模擬示範。*
+*圖中的額度和等級為模擬資料。*
 
-### 如何累積經驗？
+**橘色是經驗值，綠色是剩餘額度。** 只有每週額度時會顯示一整條。同時有兩個週期時，左邊短條顯示 **5 小時**，右邊長條顯示**每週**。各段的百分比分開計算。
 
-桌寵顯示時，CupShift 每確認 1 秒 Codex 通話開麥狀態，就增加 1 XP。安靜聽回覆時也會累計。只關閉喇叭不影響經驗。關閉麥克風、結束通話、隱藏桌寵或讀不到麥克風狀態時暫停。**桌寵不錄音，也不分析談話內容。**
+點選額度條即可重新整理。在杯子或系統匣圖示上按右鍵，展開 **Codex 剩餘額度**，就能查看各週期的重設時間，時間以電腦所在時區顯示。
 
-| 進度 | 會發生什麼？ |
-| --- | --- |
-| 5 分鐘 · 第一次升級 | 杯子輕輕跳起，身邊閃過星光。一般升級沒有提示音。 |
-| 1 小時 21 分鐘 · 第一個 10 級 | 咖啡豆長出新芽。之後每 10 級都有勳章、授勳動畫和專屬音效。 |
-| 89 小時 6 分鐘 · 第一階段 100 級 | 獲得皇冠勳章。再開麥 104 分鐘就會進入第二階段 1 級，換上新的勳章邊框和音色。 |
+以右圖為例，5 小時還剩 36%，每週還剩 72%。即使每週額度充足，也可能先用完 5 小時額度。兩個百分比不能相加。
 
-每次升級比上一次多花 1 分鐘，跨階段也一樣。每個階段都顯示 1 到 100 級。五套邊框與音色輪替，階段數會繼續增加。在成長手冊關閉「十級授勳音效」不會影響換班音效。
+杯杯透過本機已登入的 Windows 版 Codex 查詢帳號額度，依實際取得的週期顯示。開啟選單時查詢，持續開啟時約每分鐘更新。讀取失敗時顯示「暫時無法取得」，只有確認用完時才顯示 0%。杯杯不會將額度寫入存檔。
 
-### 從舊版更新
-
-從系統匣結束舊版，將 Windows 下載包完整解壓縮到新資料夾，執行 `CupShift.exe`。既有設定與遊戲最高分會保留。成長進度儲存在本機，從首次執行新版開始計算，不回溯過往的通話。
-
-[繁體中文 · CupShift](Traditional.md)
-
----
+**從舊版升級**　在系統匣圖示上按右鍵，選擇「結束桌寵」。將 ZIP 完整解壓縮到新資料夾，按兩下 `CupShift.exe`。設定、成長進度和遊戲紀錄會保留。若舊捷徑指向原資料夾，請改為指向新版。
 
 <a id="en"></a>
 
-## Your first medal
+## Check your remaining Codex allowance with one click
 
-Click your cup to see the XP bar above the four controls. Click the medal to open **Level progress** and see how much mic time you need for the next level. Switch between cups, bears and classic companions without losing progress.
+I keep Codex on my second monitor. When an update prompt appears, it can cover the shortcut I use to check my limits. Before starting a long task, I want to see how much I have left without switching screens. Now I can click the cup on my main monitor.
 
-![The toolbar shows XP, a sprout medal unlocks at level 10, and Stage 2 starts at level 1 with a new frame.](growth-en.gif)
+![Example with 68% left for the week on the left and 36% for five hours plus 72% for the week on the right](quota-en.png)
 
-*The previews use simulated levels and mic states.*
+*The previews use simulated limits and levels.*
 
-### Earning XP
+**Orange shows XP. Green shows how much Codex usage you have left.** A weekly limit gets the full row. When both limits apply, the shorter bar on the left shows the **five-hour** allowance and the longer bar on the right shows the **weekly** allowance. Each has its own percentage.
 
-While your pet is visible, you earn 1 XP per second that CupShift detects an open mic in a Codex call. Quiet moments count too. Muting playback has no effect on XP. Progress pauses when you mute the mic, end the call, hide the pet or lose the mic status signal. **CupShift does not record or analyze audio.**
+Click the green row to refresh. Right-click the cup or its system tray icon and open **Codex remaining** to see when each limit resets in your local time.
 
-| Total mic time | What happens |
-| --- | --- |
-| 5 minutes · Level 2 | Your cup does a little hop with a sparkle. Regular level-ups are silent. |
-| 1 hour 21 minutes · Level 10 | Your coffee bean sprouts. Every 10 levels, you earn a medal with a special animation and chime. |
-| 89 hours 6 minutes · Stage 1, level 100 | You earn a crown. After another 104 minutes you reach Stage 2, level 1, with a new medal frame and sound. |
+In the example on the right, 36% remains in the five-hour window and 72% for the week. You can reach the five-hour limit while you still have weekly capacity. The two percentages do not add up to a total.
 
-Each level takes one minute longer than the last, even across stages. Each stage runs from level 1 to 100. Five sets of frames and chimes cycle as your stage number grows. Turn off **Milestone sound** in Level progress to silence the chimes without affecting shift sounds.
+CupShift checks your signed-in account through the installed Codex client for Windows when you open the menu and about once a minute while it stays open. It shows only the windows Codex reports. An unsuccessful check displays “Unavailable”. Only a confirmed empty allowance shows 0%. CupShift keeps the figures in memory only.
 
-### Upgrading
+**Upgrading**　Right-click the tray icon and choose **Quit CupShift**. Extract the entire ZIP into a new folder and run `CupShift.exe`. Your preferences, progress and high scores carry over. Update any shortcuts pointing to the previous folder.
 
-Quit the old version from the system tray. Extract the entire Windows ZIP into a new folder and run `CupShift.exe`. Your settings and high scores carry over. Progress stays on this PC and starts with this update. Earlier calls do not count.
+---
 
-[English · CupShift](English.md)
+[上一版 · v0.3.0 · 杯杯成长手册 / Level progress](https://github.com/Designer-KAIRO/CupShift-for-Codex/blob/v0.3.0/Updates.md)

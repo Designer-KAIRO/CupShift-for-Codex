@@ -6,7 +6,7 @@
 
 [**Download for Windows x64**](https://github.com/Designer-KAIRO/CupShift-for-Codex/releases/latest/download/CupShift-Windows-x64.zip) · [Release notes and checksum](https://github.com/Designer-KAIRO/CupShift-for-Codex/releases/latest)
 
-**[What’s new in v0.3.0](Updates.md#en)** · Voice XP, milestone medals and stages
+**[What’s new in v0.4.0](Updates.md#en)** · Check your remaining Codex allowance with one click
 
 ![Clicking the bubble tea cup to mute the microphone, silence playback and return to the existing Codex window](desktop-en.gif)
 
@@ -20,6 +20,18 @@ I use two monitors. Codex sits on the left, and I work on the right. When the vo
 | **Games** | Opens four short games. Press **Esc** to return to your cup. |
 
 *The demo uses the actual pet and controls with a simulated desktop, Codex window and call states.*
+
+## Check your remaining Codex allowance with one click
+
+I keep Codex on my second monitor. When an update prompt appears, it can cover the shortcut I use to check my limits. Before starting a long task, I want to see how much I have left without switching screens. Now I can click the cup on my main monitor.
+
+![Example with 68% left for the week on the left and 36% for five hours plus 72% for the week on the right](quota-en.png)
+
+*The previews use simulated limits and levels.*
+
+**Orange shows XP. Green shows how much Codex usage you have left.** A weekly limit gets the full row. When both limits apply, the shorter bar on the left shows the **five-hour** allowance and the longer bar on the right shows the **weekly** allowance. Each has its own percentage.
+
+Click the green row to refresh. Right-click the cup or its system tray icon and open **Codex remaining** to see when each limit resets in your local time.
 
 ## Your first medal
 
